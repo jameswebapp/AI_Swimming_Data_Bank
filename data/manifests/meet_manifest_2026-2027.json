@@ -659,21 +659,36 @@
     "name": "FSC/EST Dual Meet (SCY)",
     "date_range": "Nov 21, 2026 *Date Change*",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/mm8results1col_079332.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-2026-fsc---est-distance-dual-21nov2026-001_025353.zip",
+    "backup_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/swmm8bkup2026-fsc-est-distance-dual-meet-01_026079.zip",
     "event_file_url": null,
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-fox-and-est-distance-dual-meet_021294.pdf",
+    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-fox-and-est-distance-dual-meet_029613.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-fox-and-est-distance-dual-meet_021294.pdf",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-fox-and-est-distance-dual-meet_029613.pdf",
         "file_type": "pdf"
       },
       {
         "label": "signup (Signup)",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSezyYW2kQlzCWF6zdVPI6u7JzAIZNhI7dM4Gs7ma4H6-6T8rQ/viewform?usp=publish-editor",
         "file_type": "other"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/mm8results1col_079332.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-2026-fsc---est-distance-dual-21nov2026-001_025353.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/swmm8bkup2026-fsc-est-distance-dual-meet-01_026079.zip",
+        "file_type": "zip"
       }
     ]
   },
@@ -758,6 +773,21 @@
         "label": "signup (Signup)",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3i0z7ftXwDUAh1NnhdyYsmsR3forW1MTuCsFaRIFBBL2eag/viewform",
         "file_type": "other"
+      },
+      {
+        "label": "warmup (Warmup)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/gbsa-tsf-2026-meet-warm-ups_028399.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "timeline (Timeline)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/gbsa-tsf-2026-sessions-timelines_002346.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "psych_sheet (Psych Sheet)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/psych-sheet-gbsa-tsf-2026-meet_012520.pdf",
+        "file_type": "pdf"
       }
     ]
   },
@@ -765,9 +795,9 @@
     "name": "NBAC Thanksgiving Meet (SCY)",
     "date_range": "Nov 13-15, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-thanksgiving-meet---final-results---pdf_004303.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-thanksgiving-meet-13nov2026-002_058237.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1Z0yWBKqeKpWuYC5tH3lcFvyzhtpDu3yE/view?usp=drive_link",
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-events-2026-nbac-thanksgiving-meet-13nov2026-002_064907.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-nbac-thanksgiving-meet---meet-notice_023267.pdf",
     "all_files": [
@@ -800,6 +830,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648679-2026-nbac-thanksgiving-meet---psych-sheet_045000.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-thanksgiving-meet---final-results---pdf_004303.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-thanksgiving-meet-13nov2026-002_058237.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1Z0yWBKqeKpWuYC5tH3lcFvyzhtpDu3yE/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1280,11 +1325,11 @@
     "result_zip_url": null,
     "backup_zip_url": null,
     "event_file_url": "https://meet.usaswimming.org/teamentry/management/295085",
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-retriever-classic-meet-announcement-3-_002330.pdf",
+    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-retriever-classic-meet-announcement-4-_041524.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-retriever-classic-meet-announcement-3-_002330.pdf",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-retriever-classic-meet-announcement-4-_041524.pdf",
         "file_type": "pdf"
       },
       {
@@ -1507,13 +1552,18 @@
     "result_pdf_url": null,
     "result_zip_url": null,
     "backup_zip_url": null,
-    "event_file_url": null,
+    "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-events-2027-mac-fabulous-february--b----mini-meet-13feb2027-001_025404.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-mac-fabulous-february-meet-notice-1-_023914.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-mac-fabulous-february-meet-notice-1-_023914.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "event_file (File)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-events-2027-mac-fabulous-february--b----mini-meet-13feb2027-001_025404.zip",
+        "file_type": "zip"
       },
       {
         "label": "signup (Signup)",
