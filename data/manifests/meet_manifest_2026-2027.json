@@ -661,7 +661,7 @@
     "season": "2026-2027",
     "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/mm8results1col_079332.pdf",
     "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-2026-fsc---est-distance-dual-21nov2026-001_025353.zip",
-    "backup_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/swmm8bkup2026-fsc-est-distance-dual-meet-01_026079.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1av9ZIsI26ToXDAGH-8xg4V-Iev0dCAGl/view?usp=drive_link",
     "event_file_url": null,
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-fox-and-est-distance-dual-meet_029613.pdf",
     "all_files": [
@@ -687,8 +687,8 @@
       },
       {
         "label": "backup_zip (Backup)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/swmm8bkup2026-fsc-est-distance-dual-meet-01_026079.zip",
-        "file_type": "zip"
+        "url": "https://drive.google.com/file/d/1av9ZIsI26ToXDAGH-8xg4V-Iev0dCAGl/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -753,9 +753,9 @@
     "name": "GBSA Thanksgiving Swimfest (SCY)",
     "date_range": "Nov 20-22, 2026 *Date Change*",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/gbsa---2026-thanksgiving-swim-fest-results_032679.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-gbsa---2026-thanksgiving-swim-fest-20nov2026-001_018471.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1P6kStoZxHNDHcaIbVgnKPF393Qt511A6/view?usp=drive_link",
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-events-gbsa---2026-thanksgiving-swim-fest-20nov2026-001_086131.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/gbsa-2026-meet-notice---final-dpdated-10-30-2026_058011.pdf",
     "all_files": [
@@ -788,6 +788,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/psych-sheet-gbsa-tsf-2026-meet_012520.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/gbsa---2026-thanksgiving-swim-fest-results_032679.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-gbsa---2026-thanksgiving-swim-fest-20nov2026-001_018471.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1P6kStoZxHNDHcaIbVgnKPF393Qt511A6/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -909,9 +924,9 @@
     "name": "NAAC Holiday Blast Mini Meet (SCY)",
     "date_range": "Nov 22, 2026 *Date Change*",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-printedresultsmini112326_011571.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-naac-holiday-blast-mini-meet-22nov2026-001_025424.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1DhQBDgE0N5HVcmKxehTfBW-1rU5AfA3s/view?usp=drive_link",
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-2026-naac-holiday-blast-mini-meet---copied-22nov2026-001_015114.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-naac-holiday-blast-mini-meet-final_084010.pdf",
     "all_files": [
@@ -944,6 +959,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648679-minipsych11152026_034978.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-printedresultsmini112326_011571.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-naac-holiday-blast-mini-meet-22nov2026-001_025424.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1DhQBDgE0N5HVcmKxehTfBW-1rU5AfA3s/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -971,6 +1001,21 @@
         "label": "signup (Signup)",
         "url": "https://docs.google.com/forms/d/1LbJq46UoXSs5wNzUmjlqICYw8DYwl_R3OHqexlko6io/viewform?chromeless=1&edit_requested=true",
         "file_type": "other"
+      },
+      {
+        "label": "warmup (Warmup)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-holiday-blast-warm-ups-sheet_056370.xlsx",
+        "file_type": "xlsx"
+      },
+      {
+        "label": "timeline (Timeline)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/blasttimeline113026_025953.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "psych_sheet (Psych Sheet)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/blastpsych113026_059052.pdf",
+        "file_type": "pdf"
       }
     ]
   },
@@ -1222,11 +1267,11 @@
     "result_zip_url": null,
     "backup_zip_url": null,
     "event_file_url": null,
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-est-mid-winter-invite_023285.pdf",
+    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-est-mid-winter-invite-1-_043504.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-est-mid-winter-invite_023285.pdf",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-est-mid-winter-invite-1-_043504.pdf",
         "file_type": "pdf"
       },
       {
@@ -1271,12 +1316,12 @@
     "result_zip_url": null,
     "backup_zip_url": null,
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-2027-01-09-rockfish-winter-wake-up-meet-file-ver-1_037360.zip",
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/rockfish-2027-jan-meet-announcement-docx_011744.pdf",
+    "meet_notice_pdf_url": null,
     "all_files": [
       {
-        "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/rockfish-2027-jan-meet-announcement-docx_011744.pdf",
-        "file_type": "pdf"
+        "label": "other (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/rockfish-2027-jan-meet-announcement-v3_034487.docx",
+        "file_type": "doc"
       },
       {
         "label": "event_file (File)",
