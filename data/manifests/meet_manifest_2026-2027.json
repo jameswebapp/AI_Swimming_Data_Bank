@@ -981,9 +981,9 @@
     "name": "NAAC Holiday Blast BB & Under Meet (SCY)",
     "date_range": "Dec 5-6, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-blastprintedresults120726_029125.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-naac-holiday-blast-mini-meet-22nov2026-002_085586.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1PiG_SXrsUS1rA-ahQa9Xy3NwT7d0z6PF/view?usp=drive_link",
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-2026-naac-holiday-blast-05dec2026-001_061540.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-naac-holiday-blast-meet-final_099529.pdf",
     "all_files": [
@@ -1016,6 +1016,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/blastpsych113026_059052.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-blastprintedresults120726_029125.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-naac-holiday-blast-mini-meet-22nov2026-002_085586.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1PiG_SXrsUS1rA-ahQa9Xy3NwT7d0z6PF/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1023,9 +1038,9 @@
     "name": "NBAC Holiday Invitational (SCY)",
     "date_range": "Dec 4-6, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-holiday-invitational-meet---final-results-pdf_010762.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-holiday-invitational-04dec2026-001_087366.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1NnetzRR1STVu6bgxzXT6UbJgJfWNn133/view?usp=sharing",
     "event_file_url": null,
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127647009-2026-nbac-holiday-invitational-meet---meet-notice_064405.pdf",
     "all_files": [
@@ -1038,6 +1053,21 @@
         "label": "signup (Signup)",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH4DH0fJfCZtLxSKo4clxmL1WmVh6HoxgnGPehtVeREM5udA/closedform",
         "file_type": "other"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-holiday-invitational-meet---final-results-pdf_010762.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-holiday-invitational-04dec2026-001_087366.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1NnetzRR1STVu6bgxzXT6UbJgJfWNn133/view?usp=sharing",
+        "file_type": "other"
       }
     ]
   },
@@ -1045,9 +1075,9 @@
     "name": "NBAC Holiday 8 & Under Meet (SCY)",
     "date_range": "Dec 6, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-holiday-8-u-invitational-meet---final-results-pdf_033365.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-holiday-8---u-invitational-06dec2026-001_033269.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/12IEDRrJgGLN6qXFnQsnTz3s6dICa4oR7/view?usp=drive_link",
     "event_file_url": null,
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127647009-2026-nbac-holiday-8-u-invitational-meet---meet-notice_085428.pdf",
     "all_files": [
@@ -1059,6 +1089,21 @@
       {
         "label": "signup (Signup)",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH4DH0fJfCZtLxSKo4clxmL1WmVh6HoxgnGPehtVeREM5udA/closedform",
+        "file_type": "other"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-holiday-8-u-invitational-meet---final-results-pdf_033365.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-holiday-8---u-invitational-06dec2026-001_033269.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/12IEDRrJgGLN6qXFnQsnTz3s6dICa4oR7/view?usp=drive_link",
         "file_type": "other"
       }
     ]
