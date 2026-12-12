@@ -169,20 +169,24 @@ def _parse_b1(line: str) -> dict:
 def _parse_c1(line: str) -> dict:
     """
     Parse C1 (Team ID) record.
-    Verified positions:
+    Verified positions (2026-12-11, against NBAC/GBSA/ASC files):
       [3-5]:   LSC code (MD)
-      [5-7]:   LSC again or blank
-      [7-11]:  Team code prefix (MD + code)
-      [11-41]: Team name (30 chars)
-    Example: C11MD      MDASC Annapolis Swim Club
-             0123456789...
+      [5-11]:  blank
+      [11-17]: Team code, LSC prefix + club code, 6 chars max
+               (MDASC + space, or MDNBAC with no trailing space)
+      [17-47]: Team name (30 chars)
+    Examples: C11MD      MDASC Annapolis Swim Club
+              C11MD      MDNBACNorth Baltimore Aquatic Club
+              0123456789...
+    Reading the code from [5-11] instead collapsed every 6-char code
+    (MDNBAC, MDNAAC, MDGBSA, MDFAST...) into a single "MD" bucket.
     """
     lsc = _s(line, 3, 5)
-    # Team code: 2-char LSC prefix at 5-7, then short code at 7-11. Usually at 5-11.
-    team_abbr = _s(line, 5, 11).strip()
-    team_name = _s(line, 11, 41).strip()
-    
-    # If team abbr is blank, it's often embedded in the first word of the team name
+    team_abbr = _s(line, 11, 17)
+    team_name = _s(line, 17, 47)
+
+    # Fallback for nonstandard files with no code at [11-17]: the code is
+    # sometimes embedded as the first word of the name field.
     if not team_abbr and " " in team_name:
         parts = team_name.split(" ", 1)
         # If the first word looks like a team code (e.g., MDASC, YCM, MDCGA)

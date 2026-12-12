@@ -13,7 +13,7 @@ Run: python -m pytest tests/test_cl2_times.py   (or plain python3)
 """
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from swim_parser.cl2_parser import _parse_d0
+from swim_parser.cl2_parser import _parse_d0, _parse_c1
 
 CHAMPS = [
     'D01MD      Yang, Calvin K              918E49C795CEAUSA0701201510MM  503 22 UN1003062026   40.96Y   39.65Y            39.38Y 4 3 1 6  4  6 13.   6000300    NN02',
@@ -56,7 +56,21 @@ def test_invitational_single_round_unchanged():
         assert r["finals_time"] is None or r["finals_time"] >= 5
         assert r["seed_time"] is not None
 
+def test_c1_team_code_positions():
+    # 5-char code + space, and 6-char codes with no trailing space.
+    # Reading [5-11] collapsed MDNBAC/MDNAAC/MDGBSA/MDFAST into "MD".
+    cases = {
+        'C11MD      MDASC Annapolis Swim Club': ('MDASC', 'Annapolis Swim Club'),
+        'C11MD      MDNBACNorth Baltimore Aquatic Club': ('MDNBAC', 'North Baltimore Aquatic Club'),
+        'C11MD      MDGBSAGbsa - Greater Baltimore Swim': ('MDGBSA', 'Gbsa - Greater Baltimore Swim'),
+        'C11MD      MDUN-1Unattached (Jcc)': ('MDUN-1', 'Unattached (Jcc)'),
+    }
+    for line, (code, name) in cases.items():
+        t = _parse_c1(line)
+        assert (t["code"], t["name"]) == (code, name), f"\n got: {t}\nwant: {(code, name)}"
+
 if __name__ == "__main__":
     test_champs_multiround()
     test_invitational_single_round_unchanged()
-    print("OK: cl2 time extraction regression tests passed")
+    test_c1_team_code_positions()
+    print("OK: cl2 time extraction + team code regression tests passed")
