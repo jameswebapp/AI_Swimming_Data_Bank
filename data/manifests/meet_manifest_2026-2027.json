@@ -1112,20 +1112,35 @@
     "name": "NBAC Christmas Invitational (SCY)",
     "date_range": "Dec 10-13, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-christmas-invitational-meet---pdf-results_094473.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-52nd-annual-christmas-invitational-10dec2026-002_086795.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1HyaNOAf1UX8Wm5pwEFWrpH46bGxq2rEs/view?usp=drive_link",
     "event_file_url": null,
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127647009-2026-nbac-christmas-invitational-meet---meet-notice_092547.pdf",
+    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-nbac-christmas-invitational-meet---meet-notice-updated-121026-_008121.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127647009-2026-nbac-christmas-invitational-meet---meet-notice_092547.pdf",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-nbac-christmas-invitational-meet---meet-notice-updated-121026-_008121.pdf",
         "file_type": "pdf"
       },
       {
         "label": "signup (Signup)",
         "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5EnwY8CMXO_Sk18DvA20UhpOwY0PXqC6XtjmuvM1hplLunQ/closedform",
+        "file_type": "other"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-nbac-christmas-invitational-meet---pdf-results_094473.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-nbac-52nd-annual-christmas-invitational-10dec2026-002_086795.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1HyaNOAf1UX8Wm5pwEFWrpH46bGxq2rEs/view?usp=drive_link",
         "file_type": "other"
       }
     ]
@@ -1134,9 +1149,9 @@
     "name": "ASC Holiday Invitational (SCY)",
     "date_range": "Dec 12-13, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-asc-holiday-invitations-results_000404.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-asc-holiday-invitational-12dec2026-001_007803.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1f4oKWXlpqNR3Jzp0n6x90mksSWXuk8gG/view?usp=drive_link",
     "event_file_url": null,
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-asc-holiday-meet-1-_058285.pdf",
     "all_files": [
@@ -1164,6 +1179,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648679-2026-asc-holiday-meet-psych-sheet_083821.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-asc-holiday-invitations-results_000404.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-asc-holiday-invitational-12dec2026-001_007803.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1f4oKWXlpqNR3Jzp0n6x90mksSWXuk8gG/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1171,9 +1201,9 @@
     "name": "LBA Blizzard Buster Invitational (SCY)",
     "date_range": "Dec 12-13, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-bb-results_039300.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-blizzard-buster-meet-12dec2026-001_083757.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1eZ1qXaQi0TcgK2FJH8Amzr-6m8GxbsQO/view?usp=drive_link",
     "event_file_url": null,
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-blizzard-buster_080742.pdf",
     "all_files": [
@@ -1201,6 +1231,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648679-bb2026-psychsheet_048551.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-bb-results_039300.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-2026-blizzard-buster-meet-12dec2026-001_083757.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1eZ1qXaQi0TcgK2FJH8Amzr-6m8GxbsQO/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1208,9 +1253,9 @@
     "name": "FSC Winter Clean Up (SCY)",
     "date_range": "Dec 13, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/winter-clean-up-results_005354.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-2026-fox-winter-clean-up-meet-13dec2026-001_089391.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1Lcmnd6Pzbp3EcAYmyxlGKY9BHcC-DztP/view?usp=drive_link",
     "event_file_url": null,
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-fox-winter-clean-up-meet_004220.pdf",
     "all_files": [
@@ -1238,6 +1283,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2026-winter-clean-up-psych-sheet_034506.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/winter-clean-up-results_005354.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/meet-results-2026-fox-winter-clean-up-meet-13dec2026-001_089391.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1Lcmnd6Pzbp3EcAYmyxlGKY9BHcC-DztP/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1802,13 +1862,18 @@
     "result_pdf_url": null,
     "result_zip_url": null,
     "backup_zip_url": null,
-    "event_file_url": null,
+    "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-2027-md-lsc---nbac-jr-champs---site-1-12mar2027-001_045369.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127647009-2027-speedo-maryland-state-junior-championship-meet---site-1-_035137.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127647009-2027-speedo-maryland-state-junior-championship-meet---site-1-_035137.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "event_file (File)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-2027-md-lsc---nbac-jr-champs---site-1-12mar2027-001_045369.zip",
+        "file_type": "zip"
       },
       {
         "label": "signup (Signup)",
