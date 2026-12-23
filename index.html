@@ -329,7 +329,7 @@ async function viewMeets(){
     <div id="mlist"><div class="skl"></div><div class="skl"></div><div class="skl"></div></div></div>`;
   app.querySelectorAll("[data-season]").forEach(el=> el.onclick = ()=>{ location.hash = "#/meets?" + el.dataset.season; });
   try{
-    const meets = await api(`meets?select=id,name,start_date,course,season&season=eq.${encodeURIComponent(cur)}&order=start_date.asc&limit=200`);
+    const meets = await api(`meets?select=id,name,start_date,course,season&season=eq.${encodeURIComponent(cur)}&order=start_date.desc&limit=200`);
     document.getElementById("mlist").innerHTML = meets.map(meetRow).join("") || `<div class="empty">No meets in this season.</div>`;
     bindMeetRows();
   }catch(e){ document.getElementById("mlist").innerHTML = `<div class="err">${esc(e.message)}</div>`; }
