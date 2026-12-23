@@ -69,8 +69,29 @@ def test_c1_team_code_positions():
         t = _parse_c1(line)
         assert (t["code"], t["name"]) == (code, name), f"\n got: {t}\nwant: {(code, name)}"
 
+def test_four_digit_distance():
+    # Real D0 lines with 4-digit distances. The distance field is
+    # cols 67-71 (right-justified); reading only 68-71 dropped the
+    # thousands digit: 1650 -> bogus "650 Freestyle", 1000 -> 0
+    # (silently skipped at ingest). Found 2026-12-23 via a missing
+    # Coen Mangum 1000 free; the whole DB had zero 1000/1650 rows.
+    cases = {
+        # 2016 NBAC Fall Warmup: 1650 free, seed 19:53.20, final 19:05.86
+        'D01MD      Litynski, Brenna K          053101BREKLIAUSA0531200115FF16501 63 UNOV1119201619:53.20Y                  19:05.86Y     2 6    11  6.   37501':
+            ("1650FR", 1650, 1193.20, 1145.86),
+        # 2020 MDSI Virtual: 1000 free, no seed, final 11:20.34
+        'D01MD      Boone, Carter S             092603CARSBOAUSA0926200317MM10001102 UNOV10202020                           11:20.34Y     2 1     2       2  01      NN80':
+            ("1000FR", 1000, None, 680.34),
+    }
+    for line, (code, dist, seed, final) in cases.items():
+        r = _parse_d0(line)
+        assert r is not None
+        got = (r["event_code"], r["distance"], r["seed_time"], r["finals_time"])
+        assert got == (code, dist, seed, final), f"\n got: {got}\nwant: {(code, dist, seed, final)}"
+
 if __name__ == "__main__":
     test_champs_multiround()
     test_invitational_single_round_unchanged()
     test_c1_team_code_positions()
-    print("OK: cl2 time extraction + team code regression tests passed")
+    test_four_digit_distance()
+    print("OK: cl2 time extraction + team code + distance regression tests passed")

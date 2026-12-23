@@ -256,9 +256,13 @@ def _parse_d0(line: str) -> Optional[dict]:
     gender = _s(line, 65, 66)
     
     # Event info - from data:  "  504" = 50m + stroke 4(Butterfly)
-    # "1001" = 100m + stroke 1(Freestyle)
-    # Pos 68-71: distance (right-justified 3 chars + stroke 1 char = 4 char field)
-    distance_str = _s(line, 68, 71)
+    # " 1001" = 100m + stroke 1(Freestyle), "16501" = 1650 + Freestyle
+    # Pos 67-71: distance (right-justified 4 chars) + stroke 1 char.
+    # Reading only 3 chars (68-71) dropped the thousands digit:
+    # 1650 was stored as bogus "650 Freestyle" and 1000 became
+    # distance 0, which ingest silently skips — every 1000 free
+    # result in the database was missing (found 2026-12-23).
+    distance_str = _s(line, 67, 71)
     stroke_code = _s(line, 71, 72)
     
     distance = int(distance_str) if distance_str.isdigit() else 0
