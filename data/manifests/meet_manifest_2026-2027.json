@@ -1305,9 +1305,9 @@
     "name": "MAS 8 & Under Meet (SCY)",
     "date_range": "Dec 19-20, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-grinch-8u-meet-results_014089.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-the-grinch-stole-my-times-8-u-2026-19dec2026-001_031538.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1N7ohlTFqXeopzHytU19vqG3MMVtKDyw6/view?usp=drive_link",
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-the-grinch-stole-my-times-8-u-2026-19dec2026-001_032717.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/updated---2026-the-grinch-stole-my-times-8-u-meet-notice-1-_090606.pdf",
     "all_files": [
@@ -1340,6 +1340,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648679-grinch-8u-psych-sheet-12-14_075022.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-grinch-8u-meet-results_014089.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-the-grinch-stole-my-times-8-u-2026-19dec2026-001_031538.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1N7ohlTFqXeopzHytU19vqG3MMVtKDyw6/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1347,9 +1362,9 @@
     "name": "MAS Distance Meet (SCY)",
     "date_range": "Dec 19-20, 2026",
     "season": "2026-2027",
-    "result_pdf_url": null,
-    "result_zip_url": null,
-    "backup_zip_url": null,
+    "result_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-the-grinch-stole-my-times-distance-results_080204.pdf",
+    "result_zip_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-the-grinch-stole-my-times-distance-2026-19dec2026-001_028731.zip",
+    "backup_zip_url": "https://drive.google.com/file/d/1HyvQ_2zSYgULEZp5WK_EURHf46Vs2JuJ/view?usp=drive_link",
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-the-grinch-stole-my-times-distance-2026-19dec2026-001_045079.zip",
     "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/updated---2026-the-grinch-stole-my-times-distance-notice-1-_026190.pdf",
     "all_files": [
@@ -1382,6 +1397,21 @@
         "label": "psych_sheet (Psych Sheet)",
         "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648679-grinch-distance-psych-sheet-12-14_086507.pdf",
         "file_type": "pdf"
+      },
+      {
+        "label": "result_pdf (PDF)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648890-2026-the-grinch-stole-my-times-distance-results_080204.pdf",
+        "file_type": "pdf"
+      },
+      {
+        "label": "result_zip (ZIP)",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648889-meet-results-the-grinch-stole-my-times-distance-2026-19dec2026-001_028731.zip",
+        "file_type": "zip"
+      },
+      {
+        "label": "backup_zip (Backup)",
+        "url": "https://drive.google.com/file/d/1HyvQ_2zSYgULEZp5WK_EURHf46Vs2JuJ/view?usp=drive_link",
+        "file_type": "other"
       }
     ]
   },
@@ -1599,11 +1629,11 @@
     "result_zip_url": null,
     "backup_zip_url": null,
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-meet-events-live-mas-invitational-2027-23jan2027-001_020213.zip",
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-live-mas-meet-notice_017930.pdf",
+    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-live-mas-meet-notice-2_055087.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-live-mas-meet-notice_017930.pdf",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-live-mas-meet-notice-2_055087.pdf",
         "file_type": "pdf"
       },
       {
@@ -1729,11 +1759,11 @@
     "result_zip_url": null,
     "backup_zip_url": null,
     "event_file_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/127648150-2027-02-05-cac-last-chance-meet-event-file-version-1_061423.zip",
-    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-last-chance-qualifying-meet-final-_048840.pdf",
+    "meet_notice_pdf_url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-last-chance-qualifying-meet-rev-1-_037849.pdf",
     "all_files": [
       {
         "label": "meet_notice_pdf (PDF)",
-        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-last-chance-qualifying-meet-final-_048840.pdf",
+        "url": "https://www.gomotionapp.com/md/UserFiles/Image/QuickUpload/2027-last-chance-qualifying-meet-rev-1-_037849.pdf",
         "file_type": "pdf"
       },
       {
