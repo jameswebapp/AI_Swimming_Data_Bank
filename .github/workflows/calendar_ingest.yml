@@ -1,0 +1,59 @@
+name: Calendar Backfill Ingest (manual)
+
+# Ingest meets backfilled from the GoMotion calendar "Past & Archived"
+# list (scraper/calendar_scraper.py), stored as release assets
+# (tag: calendar-cl2-v1). Bundles contain only meets that were missing
+# from the database (deduped by source filename and by
+# name+start_date+course), so existing meets are untouched.
+# Run seasons in chronological order.
+
+on:
+  workflow_dispatch:
+    inputs:
+      season:
+        description: 'Season to backfill'
+        required: true
+        type: choice
+        options:
+          - '2020-2021'
+          - '2021-2022'
+          - '2022-2023'
+
+jobs:
+  calendar-ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download calendar CL2 bundle for the season
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SU=$(echo "${{ inputs.season }}" | tr '-' '_')
+          mkdir -p "data/raw/$SU"
+          gh release download calendar-cl2-v1 \
+            --pattern "calendar_$SU.zip" \
+            --dir /tmp/calendar_bundle
+          unzip -o -q "/tmp/calendar_bundle/calendar_$SU.zip" -d "data/raw/$SU"
+          echo "CL2 files staged: $(find "data/raw/$SU" -name '*.cl2' | wc -l)"
+
+      - name: Parse + ingest (skip scrape/download)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          PYTHONPATH: "."
+        run: |
+          python run_pipeline.py --season "${{ inputs.season }}" \
+            --skip-scrape --skip-download
