@@ -3,10 +3,10 @@ Scrape historical meets from the Maryland Swimming GoMotion calendar
 "Past & Archived" events via its JSON API (no browser needed).
 
 Verified 2026-12-23:
-- The calendar holds events from 2019-12-15 onward (nothing for
-  2017-2018 / 2018-2019).
-- POST /rest/teamevent/rawData returns the event list; the server
-  largely ignores the date filters, so we fetch all and filter here.
+- The calendar holds events from 2015-09-11 onward. The web UI date
+  picker is misleading (setting a 2017 start still showed Dec 2019
+  first), but the API honors startDate as a lower bound; endDate is
+  ignored, so we filter the upper bound here.
 - POST /rest/ondeck/v2/meetfile/<eventId>/teamEventFile/list returns
   attachments [{id, name, url}]; results are "Meet Results-....zip"
   at /md/__eventform__/<id>_<uuid>.zip.
@@ -38,8 +38,8 @@ EVENTS_FILE = os.path.join(WORK_DIR, "events.json")
 MANIFEST_FILE = os.path.join(WORK_DIR, "manifest.json")
 ZIP_DIR = os.path.join(WORK_DIR, "zips")
 
-# Seasons to fill: 2019-2020 (from Dec 2019) through 2022-2023.
-RANGE_START = date(2019, 9, 1)
+# Seasons to fill: 2015-2016 through 2022-2023 (2023+ via season pages).
+RANGE_START = date(2015, 9, 1)
 RANGE_END = date(2023, 8, 31)
 
 USER_AGENT = (
@@ -94,7 +94,7 @@ def fetch_events():
         "isPastMeet": True,
         "isDeletedMeet": False,
         "timezone": "America/New_York",
-        "startDate": "2019-09-01T00:00:00.000Z",
+        "startDate": "2015-09-01T00:00:00.000Z",
         "endDate": "2023-08-31T00:00:00.000Z",
     }
     resp = request(session, "POST", "/rest/teamevent/rawData", json=payload)
