@@ -188,7 +188,7 @@ def ingest_data(data_file: str = DEFAULT_DATA_FILE, batch_size: int = 500, seaso
             "city": meet_info.get("city"),
             "state": meet_info.get("state"),
             "course": meet_info.get("course", "SCY"),
-            "lsc": "MD",
+            "lsc": (meet_info.get("lsc") or "MD").strip() or "MD",
             "season": meet_season,
             "source_file": meet_data.get("source_file"),
         }
@@ -271,7 +271,7 @@ def ingest_data(data_file: str = DEFAULT_DATA_FILE, batch_size: int = 500, seaso
                 # Find team
                 team_code = swimmer.get("team_code", "").strip()
                 if team_code:
-                    team_key = (team_code, "MD")
+                    team_key = (team_code, (swimmer.get("lsc") or "MD").strip() or "MD")
                     if team_key in team_cache:
                         swimmer_row["team_id"] = team_cache[team_key]
 

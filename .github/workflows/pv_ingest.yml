@@ -1,0 +1,65 @@
+name: PVS Results Ingest (manual)
+
+# Ingest Potomac Valley meets parsed from pvswim.org TM Results zips
+# (CL2 inside; see scraper/pv_scraper.py). Bundles are JSON lists of
+# parsed meets stored as release assets (tag: pv-results-v1).
+# Run seasons in chronological order. Space check before 2026-2027:
+# free-tier DB cap is 500MB.
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_tag:
+        description: 'Release tag holding the bundles'
+        required: true
+        type: choice
+        options:
+          - 'pv-results-v1'
+        default: 'pv-results-v1'
+      season:
+        description: 'Season to ingest'
+        required: true
+        type: choice
+        options:
+          - '2025-2026'
+          - '2026-2027'
+
+jobs:
+  pv-ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download PV bundle for the season
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          SU=$(echo "${{ inputs.season }}" | tr '-' '_')
+          gh release download "${{ inputs.bundle_tag }}" \
+            --pattern "pv_$SU.zip" \
+            --dir /tmp/pv_bundle
+          unzip -o -q "/tmp/pv_bundle/pv_$SU.zip" -d /tmp/pv_bundle
+          ls -la /tmp/pv_bundle
+
+      - name: Ingest parsed PV meets
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          PYTHONPATH: "."
+        run: |
+          SU=$(echo "${{ inputs.season }}" | tr '-' '_')
+          python -m backend.ingest \
+            --file "/tmp/pv_bundle/pv_$SU.json" \
+            --season "${{ inputs.season }}"
