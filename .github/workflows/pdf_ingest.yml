@@ -17,6 +17,7 @@ on:
         options:
           - 'pdf-results-v1'
           - 'pdf-results-v2'
+          - 'pdf-results-v3'
         default: 'pdf-results-v1'
       season:
         description: 'Season to backfill'

@@ -21,6 +21,8 @@ import sys
 import zipfile
 from collections import defaultdict
 
+import requests
+
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from swim_parser.pdf_parser import parse_pdf_file, _norm_name
@@ -55,15 +57,52 @@ def build_team_map():
     return team_map
 
 
+def build_first_name_candidates():
+    """last_name.lower() -> {first names} from DB swimmers (anon
+    read-only key, same one embedded in web/index.html). Lets the
+    parser expand truncated first-name fragments in overflow lines
+    (e.g. 'Call' -> 'Callum') instead of creating duplicate
+    swimmer rows at ingest."""
+    key = ("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFz"
+           "ZSIsInJlZiI6Im5mdWxrcmJ5YXF0dWlmdnJscWZoIiwicm9sZSI6ImFub24i"
+           "LCJpYXQiOjE3NzgzODMzNjQsImV4cCI6MjA5Mzk1OTM2NH0.Z2T3VD_YAJ"
+           "btGH-wV5Dj3AkZ10tRRXyqsD3_I3Np8-4")
+    headers = {"apikey": key, "Authorization": f"Bearer {key}"}
+    url = "https://nfulkrbyaqtuifvrlqfh.supabase.co/rest/v1/swimmers"
+    candidates = defaultdict(set)
+    offset = 0
+    while True:
+        resp = requests.get(
+            url, headers=headers, timeout=60,
+            params={"select": "first_name,last_name",
+                    "limit": 1000, "offset": offset})
+        resp.raise_for_status()
+        rows = resp.json()
+        for r in rows:
+            if r["first_name"] and r["last_name"]:
+                candidates[r["last_name"].lower()].add(r["first_name"])
+        if len(rows) < 1000:
+            return candidates
+        offset += 1000
+
+
 def main():
+    # Optional argv: PDF basenames to bundle (default: all). Used
+    # for the pdf-results-v3 rebuild of just the 3 meets affected
+    # by the overflow-name / unmapped-team parser fixes.
+    only = set(sys.argv[1:])
     team_map = build_team_map()
+    candidates = build_first_name_candidates()
     by_season = defaultdict(list)
     for path in sorted(glob.glob(f"{SRC}/*.pdf")):
+        if only and os.path.basename(path) not in only:
+            continue
         name = start = end = None
         if path in OVERRIDE:
             name, start, end = OVERRIDE[path]
         parsed = parse_pdf_file(path, team_map=team_map, meet_name=name,
-                                start_date=start, end_date=end)
+                                start_date=start, end_date=end,
+                                first_name_candidates=candidates)
         meet = parsed["meet"]
         assert meet["name"] and meet["start_date"], path
         assert parsed["total_results"] > 0, path

@@ -112,6 +112,7 @@ TEAM_NAME_ALIASES = {
     "gators swim club": ("CAGATOR", "CA"),
     "4msc fmsc": ("MDFMSC", "MD"),
     "unatt sprc stingrays": ("MDUN", "MD"),
+    "un sprc": ("MDSPRC", "MD"),
     "unattached fsc": ("MDUN", "MD"),
     "unattached mas": ("MDUN", "MD"),
     "unattached from all teams": ("MDUN", "MD"),
@@ -141,6 +142,23 @@ _RESULT_RE = re.compile(
     r'(?P<team>.+?)\s+'
     r'(?P<t1>NT|[XxJ]?DQ|NS|SCR|DFS|DNF|[XxJ]?' + _TIME_TOKEN + r'[YLS]?)'
     r'(?:\s+(?P<tail>.*))?$')
+# Narrow (3-column) print truncates long names at the column edge:
+# "22 McGillivray-Stubbs, 10 Mare GBSA-MD 3:01.60" — the age column
+# sorts before the truncated first-name fragment in bbox order, so
+# age lands right after the comma. Same fields, different order.
+_RESULT_OVERFLOW_RE = re.compile(
+    r'^(?P<place>\*?\d+|---|--)\s+'
+    r'(?P<last>[^,]+),\s+'
+    r'(?P<age>\d{1,2})\s+'
+    r'(?P<first>[A-Za-z][A-Za-z\'’\-]*)\s+'
+    r'(?P<team>.+?)\s+'
+    r'(?P<t1>NT|[XxJ]?DQ|NS|SCR|DFS|DNF|[XxJ]?' + _TIME_TOKEN + r'[YLS]?)'
+    r'(?:\s+(?P<tail>.*))?$')
+# Full "Last, First" occurrences anywhere in the PDF (relay member
+# lines, high-point lists, wider columns) — used to expand the
+# truncated first-name fragment of an overflow line when unique.
+_NAME_CANDIDATE_RE = re.compile(
+    r"([A-Za-z][A-Za-z'’\-]*),\s+([A-Z][a-z]{2,})\b")
 _DQ_WORDS = {"DQ", "NS", "SCR", "DFS", "DNF"}
 
 
@@ -295,7 +313,9 @@ def resolve_team(team_raw: str, team_map: Optional[dict] = None):
     from the DB teams table + CL2 C1 records.
     """
     raw = team_raw.strip()
-    raw = re.sub(r'^([A-Z])\s+(?=[A-Z]{2,}-)', '', raw)
+    # Name-field overflow can spill single-letter tokens into the
+    # team column ("J J EST-MD" for a swimmer named "... or J J").
+    raw = re.sub(r'^([A-Z]\s+)+(?=[A-Z]{2,}-)', '', raw)
     raw = re.sub(r'(-[A-Z]{2})\s+[A-Z]$', r'\1', raw)
     m = re.match(r'^(.*?)-([A-Z]{2})$', raw)
     if m:
@@ -335,7 +355,8 @@ def resolve_team(team_raw: str, team_map: Optional[dict] = None):
 def parse_pdf_file(pdf_path: str, team_map: Optional[dict] = None,
                    meet_name: Optional[str] = None,
                    start_date: Optional[str] = None,
-                   end_date: Optional[str] = None) -> dict:
+                   end_date: Optional[str] = None,
+                   first_name_candidates: Optional[dict] = None) -> dict:
     pages = _extract_pages(pdf_path)
     starts = _column_starts(pages)
     lines = []
@@ -358,6 +379,17 @@ def parse_pdf_file(pdf_path: str, team_map: Optional[dict] = None,
             break
 
     entries = []          # raw per-section entries
+    # last_name.lower() -> set of full first names seen in this PDF,
+    # plus any caller-supplied candidates (e.g. DB swimmer names) so
+    # truncated fragments expand even when the PDF never spells the
+    # full name.
+    first_name_candidates = {
+        k.lower(): set(v)
+        for k, v in (first_name_candidates or {}).items()}
+    for line in lines:
+        for last_c, first_c in _NAME_CANDIDATE_RE.findall(line):
+            first_name_candidates.setdefault(
+                last_c.lower(), set()).add(first_c)
     synthetic_event_no = 0
     cur_desc = None
     unparsed = Counter()
@@ -465,7 +497,7 @@ def parse_pdf_file(pdf_path: str, team_map: Optional[dict] = None,
                 "Individual High" in s or "Scores" in s and "Team" in s:
             continue
 
-        m = _RESULT_RE.match(s)
+        m = _RESULT_RE.match(s) or _RESULT_OVERFLOW_RE.match(s)
         if not m:
             # Only count lines that look like results (place + comma).
             if re.match(r'^(\*?\d+|---)\s+\S+,\s', s):
@@ -475,7 +507,20 @@ def parse_pdf_file(pdf_path: str, team_map: Optional[dict] = None,
         place_raw = m.group("place")
         place = int(place_raw.lstrip("*")) if place_raw[0].isdigit() \
             or place_raw.startswith("*") else None
-        name_raw = m.group("name").strip()
+        if m.re is _RESULT_OVERFLOW_RE:
+            last = m.group("last").strip()
+            first = m.group("first")
+            # Expand truncated fragment ("Mare") when this PDF
+            # spells exactly one longer first name for the surname.
+            longer = [f for f in first_name_candidates.get(
+                last.lower(), set())
+                if len(f) > len(first)
+                and f.lower().startswith(first.lower())]
+            if len(longer) == 1:
+                first = longer[0]
+            name_raw = f"{last}, {first}"
+        else:
+            name_raw = m.group("name").strip()
         if "," in name_raw:
             last, rest = name_raw.split(",", 1)
             first_parts = rest.strip().split()
