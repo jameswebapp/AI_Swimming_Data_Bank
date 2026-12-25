@@ -10,6 +10,14 @@ name: PDF Results Backfill Ingest (manual)
 on:
   workflow_dispatch:
     inputs:
+      bundle_tag:
+        description: 'Release tag holding the bundles'
+        required: true
+        type: choice
+        options:
+          - 'pdf-results-v1'
+          - 'pdf-results-v2'
+        default: 'pdf-results-v1'
       season:
         description: 'Season to backfill'
         required: true
@@ -44,7 +52,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           SU=$(echo "${{ inputs.season }}" | tr '-' '_')
-          gh release download pdf-results-v1 \
+          gh release download "${{ inputs.bundle_tag }}" \
             --pattern "pdf_$SU.zip" \
             --dir /tmp/pdf_bundle
           unzip -o -q "/tmp/pdf_bundle/pdf_$SU.zip" -d /tmp/pdf_bundle
